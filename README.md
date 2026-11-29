@@ -73,7 +73,7 @@ Se utilizan parámetros opcionales para realizar diferentes variantes de cálcul
 
 ## Autoría
 
-Estudiante: [Nombre completo]
+Estudiante: Katherine Nicole Córdova Moreno.
 
 Curso: Programación
 
