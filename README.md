@@ -13,16 +13,30 @@ El proyecto permite registrar clientes, administrar servicios especializados, cr
 - Manejo de excepciones
 - Registro de eventos mediante archivos de texto
 
+
 ## Estructura del proyecto
 
-- `main.py`: ejecuta las operaciones de demostración.
-- `entidades.py`: contiene las entidades y la clase Cliente.
-- `servicios.py`: contiene los servicios especializados.
-- `reservas.py`: administra las reservas.
-- `gestor.py`: gestiona clientes, servicios y reservas.
+- `main.py`: ejecuta las 26 operaciones de demostración.
+- `entidades.py`: contiene la clase abstracta Entidad y la clase Cliente.
+- `servicios.py`: define la clase abstracta Servicio y los tres servicios especializados.
+- `reservas.py`: administra la creación, confirmación, cancelación y procesamiento de reservas.
+- `gestor.py`: gestiona clientes, servicios y reservas mediante listas internas.
 - `excepciones.py`: contiene las excepciones personalizadas.
-- `eventos.log`: registra eventos y errores.
-- `salida_prueba.txt`: contiene la salida de ejecución del sistema.
+- `registro.py`: configura el registro de eventos y errores.
+- `pruebas.py`: contiene pruebas automatizadas utilizando unittest.
+- `eventos.log`: almacena los eventos y errores generados durante la ejecución.
+- `salida_prueba.txt`: contiene una salida de ejemplo del programa.
+
+## Ejecución y pruebas
+
+Para ejecutar la demostración:
+
+    py main.py
+
+Para ejecutar las pruebas automatizadas:
+
+    py -m unittest pruebas -v
+
 
 ## Servicios implementados
 
