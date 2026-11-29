@@ -13,7 +13,6 @@ El proyecto permite registrar clientes, administrar servicios especializados, cr
 - Manejo de excepciones
 - Registro de eventos mediante archivos de texto
 
-
 ## Estructura del proyecto
 
 - `main.py`: ejecuta las 26 operaciones de demostración.
@@ -26,17 +25,6 @@ El proyecto permite registrar clientes, administrar servicios especializados, cr
 - `pruebas.py`: contiene pruebas automatizadas utilizando unittest.
 - `eventos.log`: almacena los eventos y errores generados durante la ejecución.
 - `salida_prueba.txt`: contiene una salida de ejemplo del programa.
-
-## Ejecución y pruebas
-
-Para ejecutar la demostración:
-
-    py main.py
-
-Para ejecutar las pruebas automatizadas:
-
-    py -m unittest pruebas -v
-
 
 ## Servicios implementados
 
@@ -51,25 +39,31 @@ Para ejecutar las pruebas automatizadas:
 - Gestión de reservas.
 - Confirmación y cancelación de reservas.
 - Cálculo de costos con impuestos y descuentos.
-- Herencia y polimorfismo.
+- Aplicación de herencia y polimorfismo.
 - Manejo de excepciones personalizadas.
 - Encadenamiento de excepciones.
 - Registro de eventos y errores.
 - Ejecución de 26 operaciones de demostración.
 
-## Ejecución del proyecto
+## Ejecución y pruebas
 
-Se requiere Python 3.13 o compatible.
+Se requiere Python 3.13.16 o una versión compatible.
 
-Desde la terminal, dentro de la carpeta del proyecto, ejecutar:
+Para ejecutar la demostración, abrir una terminal dentro de la carpeta del proyecto y ejecutar:
 
 ```powershell
 py main.py
 ```
 
+Para ejecutar las pruebas automatizadas:
+
+```powershell
+py -m unittest pruebas -v
+```
+
 ## Manejo de excepciones
 
-El sistema implementa estructuras try, except, else y finally para controlar errores y permitir que la aplicación continúe funcionando.
+El sistema implementa estructuras `try`, `except`, `else` y `finally` para controlar errores y permitir que la aplicación continúe funcionando.
 
 También utiliza excepciones personalizadas y encadenamiento de excepciones.
 
@@ -79,4 +73,10 @@ Se utilizan parámetros opcionales para realizar diferentes variantes de cálcul
 
 ## Autoría
 
-Proyecto académico individual desarrollado para el curso Programación 213023.
+Estudiante: [Nombre completo]
+
+Curso: Programación
+
+Código del curso: 213023
+
+Universidad Nacional Abierta y a Distancia - UNAD
